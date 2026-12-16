@@ -41,22 +41,9 @@ pip install pygame
 Jalankan perintah berikut di terminal pada direktori utama proyek:
 ```text
 Bash
-python POCONG_BERLARI.py
+python main.py
 ```
 
 ## 🎮 Kontrol Permainan
-```text
 Spasi / Panah Atas: Melompat menghindari rintangan (sesuaikan dengan tombol di POCONG_BERLARI.py)
 Esc / Tombol Close: Keluar dari permainan
-```
-
-## 📤 Mengunggah README.md ke GitHub
-Setelah file README.md disimpan di dalam folder pocong-berlari, jalankan perintah berikut di terminal VS Code:
-
-```text
-Bash
-git add README.md
-git commit -m "Menambahkan README penjelasan dan cara instalasi game"
-git push origin main
-```
-Jika Anda ingin bagian fitur, library, dan tombol kontrol pada README.md disesuaikan persis dengan isi kode Anda, silakan tempelkan isi file POCONG_BERLARI.py atau settings.py di sini agar saya bantu lengkapi.
