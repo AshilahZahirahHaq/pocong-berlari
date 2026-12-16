@@ -18,33 +18,45 @@ pocong-berlari/
 ├── managers.py           # Pengelola alur permainan, skor, dan rintangan
 ├── settings.py           # Konfigurasi layar, kecepatan, dan konstanta game
 └── highscore.json        # Penyimpanan data skor tertinggi
-🛠️ Prasyarat & Instalasi
+```
+
+## 🛠️ Prasyarat & Instalasi
 Pastikan Python sudah terinstal (disarankan Python 3.10 atau versi terbaru).
 
 Clone repository ini:
 
+```text
 Bash
 git clone [https://github.com/AshilahZahirahHaq/pocong-berlari.git](https://github.com/AshilahZahirahHaq/pocong-berlari.git)
 cd pocong-berlari
-Instal library yang dibutuhkan (umumnya pygame):
+```
 
+Instal library yang dibutuhkan (umumnya pygame):
+```text
 Bash
 pip install pygame
-▶️ Cara Menjalankan Game
-Jalankan perintah berikut di terminal pada direktori utama proyek:
+```
 
+## ▶️ Cara Menjalankan Game
+Jalankan perintah berikut di terminal pada direktori utama proyek:
+```text
 Bash
 python POCONG_BERLARI.py
-🎮 Kontrol Permainan
+```
+
+## 🎮 Kontrol Permainan
+```text
 Spasi / Panah Atas: Melompat menghindari rintangan (sesuaikan dengan tombol di POCONG_BERLARI.py)
-
 Esc / Tombol Close: Keluar dari permainan
+```
 
-📤 Mengunggah README.md ke GitHub
+## 📤 Mengunggah README.md ke GitHub
 Setelah file README.md disimpan di dalam folder pocong-berlari, jalankan perintah berikut di terminal VS Code:
 
+```text
 Bash
 git add README.md
 git commit -m "Menambahkan README penjelasan dan cara instalasi game"
 git push origin main
+```
 Jika Anda ingin bagian fitur, library, dan tombol kontrol pada README.md disesuaikan persis dengan isi kode Anda, silakan tempelkan isi file POCONG_BERLARI.py atau settings.py di sini agar saya bantu lengkapi.
